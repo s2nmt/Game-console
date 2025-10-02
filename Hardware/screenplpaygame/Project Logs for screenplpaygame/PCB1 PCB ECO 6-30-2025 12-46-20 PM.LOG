@@ -1,0 +1,72 @@
+Removed Pin From Net: NetName=GND Pin=U1-J1_1
+Removed Pin From Net: NetName=GND Pin=U1-P8_1
+Removed Pin From Net: NetName=GND Pin=U1-P8_2
+Removed Pin From Net: NetName=RST Pin=U1-P8_11
+Removed Pin From Net: NetName=DC Pin=U1-P8_12
+Removed Pin From Net: NetName=BUZZER Pin=U1-P8_19
+Removed Pin From Net: NetName=SW6 Pin=U1-P8_22
+Removed Pin From Net: NetName=SW5 Pin=U1-P8_23
+Removed Pin From Net: NetName=SW2 Pin=U1-P8_24
+Removed Pin From Net: NetName=SW1 Pin=U1-P8_25
+Removed Pin From Net: NetName=SW4 Pin=U1-P8_27
+Removed Pin From Net: NetName=SW3 Pin=U1-P8_29
+Removed Pin From Net: NetName=DIN_WS2812 Pin=U1-P8_45
+Removed Pin From Net: NetName=GND Pin=U1-P9_1
+Removed Pin From Net: NetName=GND Pin=U1-P9_2
+Removed Pin From Net: NetName=NetR9_1 Pin=U1-P9_3
+Removed Pin From Net: NetName=NetR9_1 Pin=U1-P9_4
+Removed Pin From Net: NetName=SEL1 Pin=U1-P9_15
+Removed Pin From Net: NetName=I2C2_SCL Pin=U1-P9_19
+Removed Pin From Net: NetName=I2C2_SDA Pin=U1-P9_20
+Removed Pin From Net: NetName=SEL2 Pin=U1-P9_23
+Removed Pin From Net: NetName=CS Pin=U1-P9_28
+Removed Pin From Net: NetName=MOSI Pin=U1-P9_30
+Removed Pin From Net: NetName=SCK Pin=U1-P9_31
+Removed Pin From Net: NetName=AIN2 Pin=U1-P9_37
+Removed Pin From Net: NetName=AIN3 Pin=U1-P9_38
+Removed Pin From Net: NetName=AIN0 Pin=U1-P9_39
+Removed Pin From Net: NetName=AIN1 Pin=U1-P9_40
+Removed Pin From Net: NetName=GND Pin=U1-P9_43
+Removed Pin From Net: NetName=GND Pin=U1-P9_44
+Removed Pin From Net: NetName=GND Pin=U1-P9_45
+Removed Pin From Net: NetName=GND Pin=U1-P9_46
+Removed Member From Class: ClassName=Sheet1 Member=U1
+Added Component: Designator=U?(MODULE_BEAGLEBONEBLACK)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/BEAGLEBONE%20BLACK/Seeed+Studio/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Seeed Development Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BEAGLEBONE BLACK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BEAGLEBONE%20BLACK/Seeed+Studio/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=U?-P8_1
+Added Pin To Net: NetName=GND Pin=U?-P8_2
+Added Pin To Net: NetName=RST Pin=U?-P8_11
+Added Pin To Net: NetName=DC Pin=U?-P8_12
+Added Pin To Net: NetName=BUZZER Pin=U?-P8_19
+Added Pin To Net: NetName=SW6 Pin=U?-P8_22
+Added Pin To Net: NetName=SW5 Pin=U?-P8_23
+Added Pin To Net: NetName=SW2 Pin=U?-P8_24
+Added Pin To Net: NetName=SW1 Pin=U?-P8_25
+Added Pin To Net: NetName=SW4 Pin=U?-P8_27
+Added Pin To Net: NetName=SW3 Pin=U?-P8_29
+Added Pin To Net: NetName=DIN_WS2812 Pin=U?-P8_45
+Added Pin To Net: NetName=GND Pin=U?-P9_1
+Added Pin To Net: NetName=GND Pin=U?-P9_2
+Added Pin To Net: NetName=NetR9_1 Pin=U?-P9_3
+Added Pin To Net: NetName=NetR9_1 Pin=U?-P9_4
+Added Pin To Net: NetName=SEL1 Pin=U?-P9_15
+Added Pin To Net: NetName=I2C2_SCL Pin=U?-P9_19
+Added Pin To Net: NetName=I2C2_SDA Pin=U?-P9_20
+Added Pin To Net: NetName=SEL2 Pin=U?-P9_23
+Added Pin To Net: NetName=CS Pin=U?-P9_28
+Added Pin To Net: NetName=MOSI Pin=U?-P9_30
+Added Pin To Net: NetName=SCK Pin=U?-P9_31
+Added Pin To Net: NetName=AIN2 Pin=U?-P9_37
+Added Pin To Net: NetName=AIN3 Pin=U?-P9_38
+Added Pin To Net: NetName=AIN0 Pin=U?-P9_39
+Added Pin To Net: NetName=AIN1 Pin=U?-P9_40
+Added Pin To Net: NetName=GND Pin=U?-P9_43
+Added Pin To Net: NetName=GND Pin=U?-P9_44
+Added Pin To Net: NetName=GND Pin=U?-P9_45
+Added Pin To Net: NetName=GND Pin=U?-P9_46
+Added Member To Class: ClassName=Sheet1 Member=Component U? BEAGLEBONEBLACK

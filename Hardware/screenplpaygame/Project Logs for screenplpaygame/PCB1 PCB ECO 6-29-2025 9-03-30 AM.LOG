@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=DIN_WS2812 Pin=U1-P9_12
+Added Pin To Net: NetName=DIN_WS2812 Pin=U1-P8_45

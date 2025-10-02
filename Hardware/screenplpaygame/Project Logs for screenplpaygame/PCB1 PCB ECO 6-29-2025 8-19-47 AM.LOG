@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=SEL1 Pin=U1-P8_3
+Removed Pin From Net: NetName=SEL2 Pin=U1-P8_4
+Added Pin To Net: NetName=SEL1 Pin=U1-P9_15
+Added Pin To Net: NetName=SEL2 Pin=U1-P9_23

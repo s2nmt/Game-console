@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=GND Pin=*-2
+Removed Pin From Net: NetName=CS Pin=*-6
+Removed Pin From Net: NetName=SCK Pin=*-7
+Removed Pin From Net: NetName=MOSI Pin=*-8
+Removed Pin From Net: NetName=DIN_WS2812 Pin=*-9
+Removed Pin From Net: NetName=SW4 Pin=*-10
+Removed Pin From Net: NetName=SW3 Pin=*-11
+Removed Pin From Net: NetName=SW6 Pin=*-12
+Removed Pin From Net: NetName=SW5 Pin=*-13
+Removed Pin From Net: NetName=I2C2_SDA Pin=*-14
+Removed Pin From Net: NetName=I2C2_SCL Pin=*-15
+Removed Pin From Net: NetName=BUZZER Pin=*-16
+Removed Pin From Net: NetName=DC Pin=*-17
+Removed Pin From Net: NetName=RST Pin=*-18
+Removed Pin From Net: NetName=AIN0 Pin=*-19
+Removed Pin From Net: NetName=AIN3 Pin=*-20
+Removed Pin From Net: NetName=GND Pin=*-21
+Removed Member From Class: ClassName=Sheet1 Member=*
+Added Member To Class: ClassName=Sheet1 Member=Component R9 0R

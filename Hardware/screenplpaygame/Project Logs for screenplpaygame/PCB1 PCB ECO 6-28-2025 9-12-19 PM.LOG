@@ -1,0 +1,38 @@
+Added Pin To Net: NetName=GND Pin=U4-B1A
+Added Pin To Net: NetName=VCC Pin=U4-H2
+Added Pin To Net: NetName=GND Pin=U4-H3
+Added Pin To Net: NetName=GND Pin=U4-S1
+Added Pin To Net: NetName=GND Pin=U4-S2
+Added Pin To Net: NetName=GND Pin=U4-S3
+Added Pin To Net: NetName=GND Pin=U4-S4
+Added Pin To Net: NetName=VCC Pin=U4-V2
+Added Pin To Net: NetName=GND Pin=U4-V3
+Added Pin To Net: NetName=GND Pin=U5-B1A
+Added Pin To Net: NetName=VCC Pin=U5-H2
+Added Pin To Net: NetName=GND Pin=U5-H3
+Added Pin To Net: NetName=GND Pin=U5-S1
+Added Pin To Net: NetName=GND Pin=U5-S2
+Added Pin To Net: NetName=GND Pin=U5-S3
+Added Pin To Net: NetName=GND Pin=U5-S4
+Added Pin To Net: NetName=VCC Pin=U5-V2
+Added Pin To Net: NetName=GND Pin=U5-V3
+Added Pin To Net: NetName=H1_JoyStick Pin=U4-H1
+Added Net: Name=H1_JoyStick
+Added Pin To Net: NetName=H2_JoyStick Pin=U5-H1
+Added Net: Name=H2_JoyStick
+Added Pin To Net: NetName=SEL1 Pin=U4-B2A
+Added Net: Name=SEL1
+Added Pin To Net: NetName=SEL2 Pin=U5-B2A
+Added Net: Name=SEL2
+Added Pin To Net: NetName=V1_JoyStick Pin=U4-V1
+Added Net: Name=V1_JoyStick
+Added Pin To Net: NetName=V2_JoyStick Pin=U5-V1
+Added Net: Name=V2_JoyStick
+Added Member To Class: ClassName=Sheet1 Member=Component *1 tft20
+Added Member To Class: ClassName=Sheet1 Member=Component *4 CMT-0926-86-SMT-TR
+Added Member To Class: ClassName=Sheet1 Member=Component C1 101
+Added Member To Class: ClassName=Sheet1 Member=Component C2 101
+Added Member To Class: ClassName=Sheet1 Member=Component R1 10k
+Added Member To Class: ClassName=Sheet1 Member=Component SW6 Nut Nhan 4 Chan
+Added Member To Class: ClassName=Sheet1 Member=Component U3 WS2812B-B
+Added Member To Class: ClassName=Sheet1 Member=Component U4 COM-09032

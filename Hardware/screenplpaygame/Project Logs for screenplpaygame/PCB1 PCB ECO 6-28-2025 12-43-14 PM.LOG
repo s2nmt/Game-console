@@ -1,0 +1,12 @@
+Add Component: Footprint Not Found Button 2 Pin
+Add Component: Footprint Not Found button 4 pin
+Added Component: Designator=SW?(SW4)
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004077"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Nút Nh?n 4 Chân 6x6x9MM DIP"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component * tft20
+Add Class Member: Failed to add class member : Component B? Nut Nhan 2 Chan  6x6x5MM
+Add Class Member: Failed to add class member : Component BT? Nut Nhan 4 Chan 6x6x4MM
+Added Member To Class: ClassName=Sheet1 Member=Component SW? Nut Nhan 4 Chan

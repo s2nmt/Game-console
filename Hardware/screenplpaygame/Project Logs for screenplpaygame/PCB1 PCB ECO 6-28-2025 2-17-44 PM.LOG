@@ -1,0 +1,15 @@
+Removed Member From Class: ClassName=Sheet1 Member=SW9
+Change Component Designator: OldDesignator=*2 NewDesignator=*3
+Change Component Designator: OldDesignator=*3 NewDesignator=*4
+Change Component Designator: OldDesignator=* NewDesignator=*2
+Change Component Designator: OldDesignator=SW3 NewDesignator=SW2
+Change Component Designator: OldDesignator=SW4 NewDesignator=SW3
+Change Component Designator: OldDesignator=SW5 NewDesignator=SW4
+Change Component Designator: OldDesignator=SW6 NewDesignator=SW5
+Change Component Designator: OldDesignator=SW7 NewDesignator=SW6
+Change Component Designator: OldDesignator=SW8 NewDesignator=SW7
+Change Component Designator: OldDesignator=SW9 NewDesignator=SW8
+Change Component Designator: OldDesignator=U3 NewDesignator=U5
+Change Component Designator: OldDesignator=U4 NewDesignator=U3
+Change Component Designator: OldDesignator=U5 NewDesignator=U4
+Change Component Designator: OldDesignator=U? NewDesignator=U1

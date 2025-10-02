@@ -1,0 +1,22 @@
+Added Pin To Net: NetName=GND Pin=*-2
+Added Pin To Net: NetName=VCC Pin=*-3
+Added Pin To Net: NetName=CS Pin=*-6
+Added Pin To Net: NetName=SCK Pin=*-7
+Added Pin To Net: NetName=MOSI Pin=*-8
+Added Pin To Net: NetName=DIN_WS2812 Pin=*-9
+Added Pin To Net: NetName=SW4 Pin=*-10
+Added Pin To Net: NetName=SW3 Pin=*-11
+Added Pin To Net: NetName=SW6 Pin=*-12
+Added Pin To Net: NetName=SW5 Pin=*-13
+Added Pin To Net: NetName=I2C1_SDA Pin=*-14
+Added Pin To Net: NetName=I2C1_SCL Pin=*-15
+Added Pin To Net: NetName=BUZZER Pin=*-16
+Added Pin To Net: NetName=DC Pin=*-17
+Added Pin To Net: NetName=RST Pin=*-18
+Added Pin To Net: NetName=AIN0 Pin=*-19
+Added Pin To Net: NetName=AIN2 Pin=*-20
+Added Pin To Net: NetName=GND Pin=*-21
+Added Pin To Net: NetName=+1.8 Pin=*-22
+Added Net: Name=+1.8
+Added Pin To Net: NetName=+5 Pin=*-1
+Added Net: Name=+5

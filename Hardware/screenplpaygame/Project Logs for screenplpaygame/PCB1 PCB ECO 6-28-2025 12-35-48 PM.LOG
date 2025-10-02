@@ -1,0 +1,4 @@
+Added Component: Designator=*1(MPU6050)
+Added Member To Class: ClassName=Sheet1 Member=Component *1 MPU6050
+Added Member To Class: ClassName=Sheet1 Member=Component * tft20
+Added Member To Class: ClassName=Sheet1 Member=Component * luckfoxpicomini

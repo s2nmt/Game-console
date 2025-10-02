@@ -1,0 +1,16 @@
+Change Component Designator: OldDesignator=*2 NewDesignator=*3
+Change Component Designator: OldDesignator=C? NewDesignator=C1
+Change Component Designator: OldDesignator=C? NewDesignator=C2
+Change Component Designator: OldDesignator=U1 NewDesignator=U4
+Change Component Designator: OldDesignator=U1 NewDesignator=U5
+Added Component: Designator=SW9(SW4)
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004077"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Nút Nh?n 4 Chân 6x6x9MM DIP"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component *3 luckfoxpicomini
+Added Member To Class: ClassName=Sheet1 Member=Component C2 103
+Added Member To Class: ClassName=Sheet1 Member=Component SW9 Nut Nhan 4 Chan
+Added Member To Class: ClassName=Sheet1 Member=Component U4 WS2812B-B
+Added Member To Class: ClassName=Sheet1 Member=Component U5 WS2812B-B

@@ -1,0 +1,18 @@
+Added Pin To Net: NetName=SW3 Pin=U1-P8_5
+Added Pin To Net: NetName=SW4 Pin=U1-P8_6
+Added Pin To Net: NetName=SW6 Pin=U1-P8_22
+Added Pin To Net: NetName=SW5 Pin=U1-P8_23
+Added Pin To Net: NetName=SW2 Pin=U1-P8_24
+Added Pin To Net: NetName=SW1 Pin=U1-P8_25
+Added Pin To Net: NetName=I2C1_SCL Pin=U1-P9_17
+Added Net: Name=I2C1_SCL
+Added Pin To Net: NetName=I2C1_SDA Pin=U1-P9_18
+Added Net: Name=I2C1_SDA
+Added Pin To Net: NetName=I2C2_SCL Pin=*2-6
+Added Pin To Net: NetName=I2C2_SCL Pin=R14-2
+Added Pin To Net: NetName=I2C2_SCL Pin=U1-P9_19
+Added Net: Name=I2C2_SCL
+Added Pin To Net: NetName=I2C2_SDA Pin=*2-5
+Added Pin To Net: NetName=I2C2_SDA Pin=R15-2
+Added Pin To Net: NetName=I2C2_SDA Pin=U1-P9_20
+Added Net: Name=I2C2_SDA

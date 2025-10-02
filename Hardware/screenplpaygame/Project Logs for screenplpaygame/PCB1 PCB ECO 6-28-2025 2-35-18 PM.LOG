@@ -1,0 +1,14 @@
+Added Component: Designator=J?(Header_Duc Cong_4P 2.54)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component *3 CMT-0926-86-SMT-TR
+Added Member To Class: ClassName=Sheet1 Member=Component J? Header 1_2.54_4P
+Added Member To Class: ClassName=Sheet1 Member=Component SW2 Nut Nhan 4 Chan
+Added Member To Class: ClassName=Sheet1 Member=Component SW4 Nut Nhan 4 Chan
+Added Member To Class: ClassName=Sheet1 Member=Component SW7 Nut Nhan 4 Chan
+Added Member To Class: ClassName=Sheet1 Member=Component SW8 Nut Nhan 4 Chan
+Added Member To Class: ClassName=Sheet1 Member=Component U5 COM-09032

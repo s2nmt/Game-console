@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=CS Pin=U1-P8_11
+Added Pin To Net: NetName=RST Pin=U1-P8_11

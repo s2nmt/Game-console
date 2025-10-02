@@ -1,0 +1,8 @@
+Added Component: Designator=LED?(LED_phi 5_Xanh_Do)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001547"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Led 2 Màu Xanh Ð? Phi 5 (Katot chung)"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component LED? Led 2 Màu Xanh Ð? Phi 5 (Katot chung)
